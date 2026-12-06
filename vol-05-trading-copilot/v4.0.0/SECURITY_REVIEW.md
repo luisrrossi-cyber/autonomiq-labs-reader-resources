@@ -14,6 +14,6 @@ Reviewed the exact Starter and Reference ZIPs intended for public release. Verif
 - Both ZIP CRC checks — PASS.
 - No credential-like filenames, private-key blocks, common GitHub/AWS/Google token shapes, or credential assignments were found in the archived text.
 - The reference project is offline and uses synthetic fixtures. Its public safety boundary is stated in the README and book.
-- Python 3.10.11 full suite: 34/34 PASS. Python 3.11/3.12 independent execution remains pending.
+- Python 3.10.11 full suite: 34/34 PASS. Python 3.11.3 full suite: 34/34 PASS. Python 3.12 execution remains pending.
 
 This is a scoped release-content check, not a general security certification. No KDP upload or cover approval is included.
